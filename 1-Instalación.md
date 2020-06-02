@@ -23,7 +23,7 @@ Para instalar los cambios al código fuente de Superset sera necesario realizar 
 * cp variables.less 		~/superset/static/assets/stylesheets/less/cosmo/
 * cp index.less 			~/superset/static/assets/stylesheets/less/
 * cp gob-cba-logo-1.jpg 	        ~/superset/static/assets/images/
-* cp _script_tag.html 	        ~/superset/templates/superset/partials/
+* cp base.html 	        ~/superset/templates/superset
 
 4.- Dentro del directorio ~/superset/static/assets/ ejecutar el comando: 
 * sudo yarn
