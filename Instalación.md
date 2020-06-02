@@ -7,18 +7,18 @@ Para instalar los cambios al código fuente de Superset sera necesario realizar 
 
 3.- Copiar los archivos de la carpeta  release_superset hacia el path de instalación de Superset respetando las ubicaciones:
 
-cp Diverging.css 		~/superset/static/assets/src/visualizations/
-cp Diverging.jsx 		~/superset/static/assets/src/visualizations/
-cp index.js 			~/superset/static/assets/src/visualizations/
-cp visTypes.js 			~/superset/static/assets/src/explore/
-cp diverging.png 		~/superset/static/assets/images/viz_thumbnails/
-cp viz.py 		        ~/superset/
-cp controls.jsx 		~/superset/static/assets/src/explore/
-cp big_number.js 		~/superset/static/assets/src/visualizations/
-cp variables.less 		~/superset/static/assets/stylesheets/less/cosmo/
-cp index.less 			~/superset/static/assets/stylesheets/less/
-cp gob-cba-logo-1.jpg 	        ~/superset/static/assets/images/
-cp _script_tag.html 	        ~/superset/templates/superset/partials/
+* cp Diverging.css 		~/superset/static/assets/src/visualizations/
+* cp Diverging.jsx 		~/superset/static/assets/src/visualizations/
+* cp index.js 			~/superset/static/assets/src/visualizations/
+* cp visTypes.js 			~/superset/static/assets/src/explore/
+* cp diverging.png 		~/superset/static/assets/images/viz_thumbnails/
+* cp viz.py 		        ~/superset/
+* cp controls.jsx 		~/superset/static/assets/src/explore/
+* cp big_number.js 		~/superset/static/assets/src/visualizations/
+* cp variables.less 		~/superset/static/assets/stylesheets/less/cosmo/
+* cp index.less 			~/superset/static/assets/stylesheets/less/
+* cp gob-cba-logo-1.jpg 	        ~/superset/static/assets/images/
+* cp _script_tag.html 	        ~/superset/templates/superset/partials/
 
 
 
