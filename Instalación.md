@@ -1,5 +1,8 @@
 ## Guía de instalación
 
+Requisitos:
+Detener servicio de Superset
+
 Para instalar los cambios al código fuente de Superset sera necesario realizar una serie de pasos que se detalla a continuación:
 
 1.- Clonar el proyecto  https://github.com/hmoralesp/ss_cordoba.git o descargar los archivos del repositorio
@@ -25,6 +28,8 @@ Para instalar los cambios al código fuente de Superset sera necesario realizar 
 4.- Dentro del directorio ~/superset/static/assets/ ejecutar el comando: 
 * sudo yarn
 * sudo npm run prod
+
+5.- Levantar servicio de superset
 
 
 
