@@ -22,7 +22,7 @@ Para instalar los cambios al código fuente de Superset sera necesario realizar 
 * cp big_number.js 		~/superset/static/assets/src/visualizations/
 * cp variables.less 		~/superset/static/assets/stylesheets/less/cosmo/
 * cp index.less 			~/superset/static/assets/stylesheets/less/
-* cp gob-cba-logo-1.jpg 	        ~/superset/static/assets/images/
+* cp gob-cba-logo-1.png 	        ~/superset/static/assets/images/
 * cp base.html 	        ~/superset/templates/superset/
 
 4.- Dentro del directorio ~/superset/static/assets/ ejecutar el comando: 
