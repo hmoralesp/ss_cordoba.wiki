@@ -22,7 +22,9 @@ Para instalar los cambios al código fuente de Superset sera necesario realizar 
 * cp gob-cba-logo-1.jpg 	        ~/superset/static/assets/images/
 * cp _script_tag.html 	        ~/superset/templates/superset/partials/
 
-
+4.- Dentro del directorio ~/superset/static/assets/ ejecutar el comando: 
+* sudo yarn
+* sudo npm run prod
 
 
 
