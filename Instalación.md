@@ -1,3 +1,5 @@
+## Guía de instalación
+
 Para instalar los cambios al código fuente de Superset sera necesario realizar una serie de pasos que se detalla a continuación:
 
 1.- Clonar el proyecto  https://github.com/hmoralesp/ss_cordoba.git o descargar los archivos del repositorio
