@@ -25,6 +25,7 @@ Para instalar los cambios al código fuente de Superset sera necesario realizar 
 * cp gob-cba-logo-1.png 	        ~/superset/static/assets/images/
 * cp base.html 	        ~/superset/templates/superset/
 * cp superset-logo@2x.png   ~/superset/static/assets/images/
+* cp navbar.html ~/superset/templates/appbuilder
 
 4.- Dentro del directorio ~/superset/static/assets/ ejecutar el comando: 
 * sudo yarn
