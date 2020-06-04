@@ -1,4 +1,4 @@
-El release entregado realiza cambios en el login de superset adaptandolo a los estilos y temas del proyecto.
+El release realiza cambios en el login de superset adaptandolo a los estilos y temas del proyecto.
 
 ![](https://i.ibb.co/R9HSF0C/login.png)
 
