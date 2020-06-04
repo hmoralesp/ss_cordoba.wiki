@@ -37,7 +37,7 @@ Usando el ejemplo anterior quedaria de la siguiente manera:
 El chart hara los calculos de porcentajes en cada rango de edad.
 
 Note: Es importante que en la columna genero contenga los registros "Hombre" y "Mujer" ya que esos son valores que espera
-el chart en caso de que esos valores no los tenga no sera considerados y por lo tanto el chart mostrara porcentajes en 0 
+el chart en caso de que esos valores no los tenga no seran considerados y por lo tanto el chart mostrara porcentajes en 0.
 
 
 
