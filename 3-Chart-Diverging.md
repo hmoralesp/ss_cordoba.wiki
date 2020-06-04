@@ -48,7 +48,7 @@ Diverging.jsx contiene un componente en React el cual se encarga de tomar los da
 
 To do:
 * Corregir Bug de Responsive
-* Agregar funcionalidad para ser un chart mas generico.
+* Agregar/Corregir funcionalidad para ser un chart  genérico y poder enviar su solicitud de agregarlo a la comunidad de Superset.
 
 
 
