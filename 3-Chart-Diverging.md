@@ -3,6 +3,9 @@ Hombres y Mujeres
 
 ![](https://i.ibb.co/Jyq4vXg/diverging.png)
 
+
+![](https://i.ibb.co/mFFnnBk/diverging-2.png)
+
 Los archivos modificados son los siguientes:
 
 * Diverging.css
