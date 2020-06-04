@@ -20,10 +20,12 @@ Para hacer uso de la vizualizacion requiere de una consulta SQL con tres columna
 * Edad
 * Total por edad y genero
 
-Ejemplo
-Genero    Edad      Total
-Hombre     25        2
-Mujer      
+Ejemplo:
+
+* Genero-----Edad-------Total
+* Hombre------25----------2
+* Mujer-------10----------8
+* Mujer-------85----------2
 
 
 
