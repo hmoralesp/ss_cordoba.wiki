@@ -15,17 +15,29 @@ Los archivos modificados son los siguientes:
 * diverging.png
 * viz.py
 
-Para hacer uso de la vizualizacion requiere de una consulta SQL con tres columnas importantes.
+Para hacer uso de la vizualizacion requiere de una consulta SQL con dos columnas importantes.
 * Genero
 * Edad
-* Total por edad y genero
+
 
 Ejemplo:
 
-* Genero-----Edad-------Total
-* Hombre------25----------2
-* Mujer-------10----------8
-* Mujer-------85----------2
+* Genero-----Edad
+* Hombre------25
+* Mujer-------25
+* Mujer-------85
+
+Es requisito usar los controles de Superset  _Group by_ y _Metrics_
+
+Usando el ejemplo anterior quedaria de la siguiente manera:
+
+* Group by:    Genero , Edad
+* Metrics:     SUM(Edad)
+
+El chart hara los calculos de porcentajes en cada rango de edad.
+
+Note: Es importante que en la columna genero contenga los registros "Hombre" y "Mujer" ya que esos son valores que espera
+el chart en caso de que esos valores no los tenga no sera considerados y por lo tanto el chart mostrara porcentajes en 0 
 
 
 
