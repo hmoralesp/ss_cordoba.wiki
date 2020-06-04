@@ -40,4 +40,20 @@ Note: Es importante que en la columna genero contenga los registros "Hombre" y "
 el chart en caso de que esos valores no los tenga no seran considerados y por lo tanto el chart mostrara porcentajes en 0.
 
 
+### Notas para el desarrollador
+
+Dentro del archivo viz.py existe una clase llamada DivergingViz, el cual contiene funciones dentro del backend que realiza la consulta SQL y retorna los datos en formato JSON para ser usados dentro del frontend.
+
+Diverging.jsx contiene un componente en React el cual se encarga de tomar los datos enviados por el backend y renderiza los resultados
+
+To do:
+* Corregir Bug de Responsive
+* Agregar funcionalidad para ser un chart mas generico.
+
+
+
+
+
+
+
 
