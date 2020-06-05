@@ -27,6 +27,7 @@ Una vez finalizado se podrá observar que el servicio ya está ejecutándose.
 
 ![](https://i.ibb.co/mRgyS5L/6.png)
 ![](https://i.ibb.co/C2PxzC8/7.png)
+
 Por defecto las credenciales de acceso a la base de datos son:
 * Host: 127.0.0.1
 * Port: 5432
