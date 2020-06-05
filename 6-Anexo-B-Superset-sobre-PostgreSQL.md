@@ -6,14 +6,25 @@ Este anexo pretende ser una guía para la instalación de PostgreSQL sobre un am
 
 Crear un archivo con el siguiente comando:
 
+![](https://i.ibb.co/gdSX8Tx/1.png)
+
+
+
+
 Agregar la siguiente línea al archivo:
+![](https://i.ibb.co/CHgYPMv/2.png)
 
 Ejecutar los siguientes comandos:
+![](https://i.ibb.co/P4nqck7/3.png)
+![](https://i.ibb.co/Q9TnsJc/4.png)
+
 
 Instalar PostgreSQL con el comando:
+![](https://i.ibb.co/gPZ4DWq/5.png)
 
 Una vez finalizado se podrá observar que el servicio ya está ejecutándose.
-
+![](https://i.ibb.co/mRgyS5L/6.png)
+![](https://i.ibb.co/C2PxzC8/7.png)
 Por defecto las credenciales de acceso a la base de datos son:
 * Host: 127.0.0.1
 * Port: 5432
