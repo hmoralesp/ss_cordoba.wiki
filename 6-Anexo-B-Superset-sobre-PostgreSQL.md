@@ -38,11 +38,16 @@ Por defecto las credenciales de acceso a la base de datos son:
 Una vez finalizada la instalacion de superset y previo a inicializarlo 
 se debe realizar la configuracion para que use PostgreSQL.
 
+Nota: La guia omite la instalacion de librerías y dependencias para instalar superset.
+
+
 Se utilizara los siguientes datos de la base de datos. HOST, USER, PASSWORD, PORT y DATABASE. Se debe de formar la siguiente URL usando los datos mencionados anteriormente:
 
 * SQLALCHEMY_DATABASE_URI = postgresql://USER: PASSWORD@HOST/DATABASE
 
 Tal configuración debe ser modificada en el archivo config.py, se comenta la línea de conexión a SQLite y escribe la que se generó anteriormente
+
+![](https://i.ibb.co/6Z1GQ9R/8.png)
 
 Por últimos pasos:
 Se crea el usuario admin
